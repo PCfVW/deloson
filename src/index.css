@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+body {
+  margin: 0;
+}
+
+@keyframes best-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.3); }
+  50% { box-shadow: 0 0 24px 6px rgba(251, 191, 36, 0.5); }
+}
+
+.animate-best-glow {
+  animation: best-glow 2s ease-in-out infinite;
+}
